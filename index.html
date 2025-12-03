@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Balunkeswar Jewellers</title>
+  <meta name="description" content="Balunkeswar Jewellers — Fine gold & diamond jewellery" />
+  <link rel="icon" href="/assets/favicon.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="/assets/logo.svg" alt="Balunkeswar Jewellers logo" class="logo" />
+        <span class="brand-text">Balunkeswar Jewellers</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#stores" class="nav-link">Stores</a>
+        <a href="#contact" class="nav-link btn-primary">Contact</a>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 class="hero-title">Timeless Craftsmanship<br/><span>Exquisite Gold & Diamond Jewellery</span></h1>
+          <p class="hero-sub">Handcrafted designs, ethically sourced stones, and heirloom quality — now at Balunkeswar Jewellers.</p>
+          <div class="hero-cta">
+            <a href="#collections" class="btn-outline">Explore Collections</a>
+            <a href="#stores" class="btn-primary">Find a Store</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <!-- Decorative SVG / placeholder art -->
+          <svg viewBox="0 0 600 400" class="hero-illustration" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#f8e7d6"></stop>
+                <stop offset="1" stop-color="#fff6f0"></stop>
+              </linearGradient>
+            </defs>
+            <rect rx="20" width="100%" height="100%" fill="url(#g1)"/>
+            <g transform="translate(60,40)">
+              <path d="M50 80 C90 10,170 10,210 80 C250 150,170 200,110 160 C50 120,20 150,50 80 Z" fill="#ffd7b7" opacity="0.95"/>
+              <circle cx="150" cy="70" r="36" fill="#fff"/>
+              <circle cx="150" cy="70" r="22" fill="#ffd39a"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="wave"></div>
+    </section>
+
+    <section id="collections" class="collections container">
+      <h2 class="section-title">Featured Collections</h2>
+      <p class="section-sub">A curated selection — modern heirlooms for every celebration.</p>
+
+      <div class="grid" id="product-grid">
+        <!-- product cards will be injected by JS for quick editing -->
+      </div>
+
+      <div class="more">
+        <a href="#collections" class="btn-outline">View All Collections</a>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container about-inner">
+        <div class="about-card reveal">
+          <h3>Our Story</h3>
+          <p>Balunkeswar Jewellers started as a family craft studio — generations of goldsmiths bringing contemporary elegance to classic designs. We emphasize quality, transparency and trust.</p>
+          <ul>
+            <li>Hallmarked gold</li>
+            <li>Conflict-free diamonds</li>
+            <li>Lifetime cleaning & service</li>
+          </ul>
+        </div>
+        <div class="about-visual reveal">
+          <img src="/assets/about-sample.svg" alt="Showcase" />
+        </div>
+      </div>
+    </section>
+
+    <section id="stores" class="stores container">
+      <h2 class="section-title">Find a store</h2>
+      <p class="section-sub">Visit our showrooms to try on pieces and speak with our consultants.</p>
+
+      <div class="stores-grid">
+        <div class="store-card reveal">
+          <h4>Bhubaneswar</h4>
+          <p>MG Road, Near City Center<br/>Phone: +91 70000 00001</p>
+        </div>
+        <div class="store-card reveal">
+          <h4>Cuttack</h4>
+          <p>Silver Street, Old Town<br/>Phone: +91 70000 00002</p>
+        </div>
+        <div class="store-card reveal">
+          <h4>Bolangir</h4>
+          <p>Main Bazaar<br/>Phone: +91 70000 00003</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Get in touch</h2>
+      <div class="contact-grid">
+        <form class="contact-form reveal" onsubmit="event.preventDefault(); alert('Thanks — demo only. Replace with your own backend or Netlify Forms.');">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn-primary" type="submit">Send message</button>
+        </form>
+        <div class="contact-info reveal">
+          <h3>Visit us</h3>
+          <p>Balunkeswar Jewellers<br/>Fine jewellery & bespoke designs</p>
+          <p>Email: info@balunkeswar.example<br/>Phone: +91 70000 00000</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram" class="social">Instagram</a>
+            <a href="#" aria-label="Facebook" class="social">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Balunkeswar Jewellers — All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
